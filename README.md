@@ -3,7 +3,7 @@
 Privacy-first offline PDF toolkit supporting **Merge PDF**, **Split & Rotate**, **Compress & Optimize**, and **Images to PDF**.
 
 - **Live Free Web Tool (9 Languages)**: https://tools.zanpath.com/pdf-suite/
-- **Pro Desktop & Batch Edition ($4.99/mo or $14.99 One-Time)**: https://ko-fi.com/creekyank/shop
+- **Pro Desktop & Batch Edition ($7+ Early-Bird One-Time on Ko-fi)**: https://ko-fi.com/s/5a1bb5ec90
 - **All Zanpath Tools**: https://tools.zanpath.com/
 
 ## Editions
